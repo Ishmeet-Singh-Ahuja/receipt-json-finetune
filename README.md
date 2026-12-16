@@ -8,7 +8,7 @@
 ![OpenAI](https://img.shields.io/badge/OpenAI-GPT--5.4_mini-412991?logo=openai&logoColor=white)
 ![Colab](https://img.shields.io/badge/Colab-T4_GPU-F9AB00?logo=googlecolab&logoColor=white)
 
-I fine-tuned **Llama-3.2-3B-Instruct** with QLoRA on a free Colab T4 GPU to turn receipt text into structured JSON (items, quantities, prices, tax, totals). Then I compared it with **GPT-5.4 mini** on the same 100 test receipts.
+fine-tuned **Llama-3.2-3B-Instruct** with QLoRA on a free Colab T4 GPU to turn receipt text into structured JSON (items, quantities, prices, tax, totals). Then compared it with **GPT-5.4 mini** on the same 100 test receipts.
 
 ## Key findings
 
